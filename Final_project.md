@@ -76,3 +76,6 @@ GET<users/1509398429139456/vote>
 ```
 # Link APK
 https://drive.google.com/file/d/1QOnG7fILowb_99cv8fmqjfCcgD5xMfyM/view?usp=sharing
+
+# ผลของชุดการทดสอบ
+1. สามารถทดสอบได้่สมบูรณ์ดี แต่ต้องหน่วงเวลารอโหลดข้อมูลก่อนที่จะเริ่มกระบวนการต่างๆในหน้านั้น ไม่เช่นนั้นจะFail
