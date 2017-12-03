@@ -74,8 +74,15 @@ GET<users/1509398429139456/vote>
    "test":"5"
 }
 ```
+
+# Video Present
+https://www.youtube.com/watch?v=dM9VekRQP90
+
 # Link APK
 https://drive.google.com/file/d/1QOnG7fILowb_99cv8fmqjfCcgD5xMfyM/view?usp=sharing
 
 # ผลของชุดการทดสอบ
-1. สามารถทดสอบได้่สมบูรณ์ดี แต่ต้องหน่วงเวลารอโหลดข้อมูลก่อนที่จะเริ่มกระบวนการต่างๆในหน้านั้น ไม่เช่นนั้นจะFail
+1. ทำ UI Test สามารถทดสอบได้่สมบูรณ์ดี แต่ต้องหน่วงเวลารอโหลดข้อมูลก่อนที่จะเริ่มกระบวนการต่างๆในหน้านั้น ไม่เช่นนั้นจะFail
+![](https://scontent.fbkk1-2.fna.fbcdn.net/v/t31.0-8/24255012_1528682300544402_1412100175418683157_o.jpg?oh=453e24dfbdda052e2ed88e098e79a301&oe=5A99D3DE)
+2. ทำ Unit Test เพื่อทดสอบการเรียกข้อมูลจาก Firebase
+![](https://scontent.fbkk1-2.fna.fbcdn.net/v/t31.0-8/24302026_1528682303877735_5395271128436819369_o.jpg?oh=81d088318d0c92cf81a10263b7b6de69&oe=5A9A4901)
